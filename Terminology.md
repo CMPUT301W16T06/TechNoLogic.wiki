@@ -14,4 +14,4 @@ My Bids (MyItemBids) - A list of Computers the User has bid on
 
 My Borrows (MyBorrows) - A list of Computers the User has possession of
 
-OutForBorrows - A list of Computers the User owns and is in possession of Other Users
+Lent - A list of Computers the User owns and is in possession of Other Users
