@@ -4,7 +4,7 @@ Computer - The ‘thing’ being lent and borrowed
 
 User - The account that is currently logged in on the application
 
-Other Users? - Other accounts that are not logged in on the application?
+Other Users - Other accounts that are not logged in on the application
 
 Main Menu -  The slidable window
 
