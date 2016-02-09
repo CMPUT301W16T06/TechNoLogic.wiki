@@ -1,6 +1,6 @@
 Terms of stuff
 ---------------
-Computer - The ‘thing’
+Computer - The ‘thing’ being lent and borrowed
 
 User - The account that is currently logged in on the application
 
