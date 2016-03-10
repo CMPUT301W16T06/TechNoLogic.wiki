@@ -1,3 +1,10 @@
+Mar 10rd 2016
+*gknoblau - Done: set up elastic search, put in a sweet plugin and put in test values; In progress: search for part 4
+*jklotz1 - Done: implementing elastic search in app; In progress: creating master elastic search class/methods, things
+*ewong3 - Done: n/a ; In Progress: users
+*jordanschraa - Done: n/a ; In progress: use cases, unit test, bidding and borrowing
+*lnreyes: Done: use cases ; In Progress: test cases, bidding and borrowing, logo
+
 Mar 3rd 2016
 *gknoblau - Done: made our own elastic search server, In progress: setting up meeting to assign tasks for part 4 and populating database for testing
 *jklotz1 - Done: nothing, In progress: setting up meeting to assign tasks for part 4
