@@ -1,4 +1,11 @@
-Mar 10rd 2016
+Mar 17th 2016
+*gknoblau - Done: part 4, In progress: photos, location
+*jklotz1 - Done: part 4, In progress: borrowing and returning
+*ewong3 - Done: part 4, In progress: user, offline behaviour
+*jordanschraa - Done: part 4, In progress: special thing
+*lnreyes: Done: part 4 ; In Progress: making it look awesome
+
+Mar 10th 2016
 *gknoblau - Done: set up elastic search, put in a sweet plugin and put in test values; In progress: search for part 4
 *jklotz1 - Done: implementing elastic search in app; In progress: creating master elastic search class/methods, things
 *ewong3 - Done: n/a ; In Progress: users
