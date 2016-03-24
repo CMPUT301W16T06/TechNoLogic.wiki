@@ -1,3 +1,10 @@
+Mar 24th 2016
+*gknoblau - Done: kind of geolocation, in progress: geolocation, photos
+*jklotz1 - Done: borrowing, return, in progress: clean up, offline
+*ewong3 - Done: users, in progress: users - click to see owner info
+*jordanschraa - Done: n/a, in progress: tbd
+*lnreyes: Done: n/a, in progress: tbd
+
 Mar 17th 2016
 *gknoblau - Done: part 4, In progress: photos, location
 *jklotz1 - Done: part 4, In progress: borrowing and returning
