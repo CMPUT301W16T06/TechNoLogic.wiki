@@ -13,3 +13,7 @@ https://sites.google.com/site/gson/gson-user-guide
 Google Map API
 - used for location
 https://developers.google.com/maps/documentation/android-api/start#step_2_install_the_google_play_services_sdk
+
+Espresso
+- used for testing
+https://google.github.io/android-testing-support-library/docs/espresso/
